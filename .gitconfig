@@ -1,0 +1,6 @@
+[user]
+	name = Lena Ulyanov
+	email = lenau40-afk@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
